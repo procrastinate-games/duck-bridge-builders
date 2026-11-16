@@ -1,0 +1,22 @@
+{
+  "schema": "game-ai-usage/report@2",
+  "report_id": "0bc450f3-b43a-4240-9ffa-3abf7a057f96",
+  "repo": "procrastinate-games/duck-bridge-builders",
+  "date": "2026-11-09",
+  "accuracy": "exact",
+  "models": [
+    {
+      "provider": "anthropic",
+      "model": "claude-fable-5-2",
+      "price_tier": null,
+      "calls": 2,
+      "input_tokens": 6,
+      "output_tokens": 2911,
+      "reasoning_tokens": null,
+      "cache_read_tokens": 126080,
+      "cache_write_tokens": 42159,
+      "cache_write_5m_tokens": 0,
+      "cache_write_1h_tokens": 42159
+    }
+  ]
+}
