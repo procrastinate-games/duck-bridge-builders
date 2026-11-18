@@ -39,3 +39,7 @@ npm run deploy      # = cf deploy: builds with Vite and uploads dist to Cloudfla
 ```
 
 `npm run build` alone produces a plain static `dist/` (relative paths via `base: './'`), so the game also runs on any static host (GitHub Pages, Netlify, an S3 bucket). The Worker serves `index.html` for unknown paths (single-page-application mode), so refreshing never breaks. Progress is saved in `localStorage`.
+
+## Play more browser games
+
+Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
