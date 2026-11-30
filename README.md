@@ -42,4 +42,4 @@ npm run deploy      # = cf deploy: builds with Vite and uploads dist to Cloudfla
 
 ## Play more browser games
 
-Find this game and the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
+[Play Duck Bridge Builders](https://procrastinate.games/games/duck-bridge-builders/) and browse the rest of the collection at [Games to Procrastinate To](https://procrastinate.games/).
