@@ -1,6 +1,6 @@
 {
   "name": "duck-bridge-builders",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -22,5 +22,5 @@
     "@dimforge/rapier3d-compat": "^0.21.0",
     "three": "^0.187.0"
   },
-  "description": "Duck Bridge Builders \u2014 cozy 3D physics bridge-building game (Three.js + Rapier)."
+  "description": "Duck Bridge Builders — cozy 3D physics bridge-building game (Three.js + Rapier)."
 }
