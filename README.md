@@ -27,7 +27,9 @@ npm run shots       # (dev server running) captures screenshots of the full buil
 
 ## Build & deploy (Cloudflare)
 
-Live: https://pg-duck-bridge-builders.register-c02.workers.dev
+Live: https://duck-bridge-builders.procrastinate.games/
+
+Progress and settings start fresh at the new address. The previous address, https://pg-duck-bridge-builders.register-c02.workers.dev/, still serves the same release and keeps the saves and settings made there. Save keys and formats and the Worker name are unchanged.
 
 Hosted as a static-assets Cloudflare Worker, configured by `cloudflare.config.ts` and deployed with the [`cf` CLI](https://developers.cloudflare.com/cf/):
 

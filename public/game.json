@@ -32,5 +32,6 @@
     "construction",
     "physics-puzzles"
   ],
-  "lastModified": "2026-11-30"
+  "useCustomDomain": true,
+  "lastModified": "2026-11-10"
 }

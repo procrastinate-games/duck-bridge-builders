@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   publish:
-    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@v1
+    uses: procrastinate-games/game-publisher/.github/workflows/publish.yml@v2
     secrets: inherit
     with:
       test-command: npm run sim-check
