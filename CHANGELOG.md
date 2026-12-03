@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 — 2026-12-03
+
+- Account sync is now loaded from procrastinate.games when you play there, so it can be improved without updating the game.
+
 ## 1.0.2 — 2026-12-03
 
 - Prepares optional account sync: when you are signed in on procrastinate.games, your progress can be saved to your account and continued on another device (after you agree). Nothing changes when you play without an account.
